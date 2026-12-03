@@ -1,0 +1,43 @@
+== part 1
+numpy 2.3.3 | scipy 1.16.2 | matplotlib 3.10.8 | seed 0
+
+== part 2
+easy   p=0.3    10 tries: simulated 0.973 | formula 0.972   biggest gap 0.003
+medium p=0.05   10 tries: simulated 0.403 | formula 0.401   biggest gap 0.006
+hard   p=0.005  10 tries: simulated 0.051 | formula 0.049   biggest gap 0.003
+
+== part 3
+k=1     simulated 0.070 | formula 0.070
+k=10    simulated 0.356 | formula 0.356
+k=100   simulated 0.705 | formula 0.704
+k=1000  simulated 0.880 | formula 0.880
+slope of the tail: -0.399  (theory: -b = -0.4)
+
+== part 4
+k=1    right answer most common: 0.351 | wrong answer most common: 0.249
+k=11   right answer most common: 0.627 | wrong answer most common: 0.312
+k=51   right answer most common: 0.822 | wrong answer most common: 0.176
+k=201  right answer most common: 0.966 | wrong answer most common: 0.032
+bound on losing to the top rival at k=201: 0.184  (measured error, any wrong answer 0.034)
+
+== part 5
+equal bell-curve noise      k=1: 0.198  k=10: 0.496  k=100: 0.735  k=10,000: 0.927  k=1,000,000: 0.973
+equal Gumbel noise          k=1: 0.198  k=10: 0.373  k=100: 0.402  k=10,000: 0.406  k=1,000,000: 0.406
+wrong answers 1.2x noisier  k=1: 0.198  k=10: 0.412  k=100: 0.473  k=10,000: 0.405  k=1,000,000: 0.256
+Gumbel ceiling from the formula: 0.405
+
+== part 6
+R=0.1      affordable tries  1,000.0   gamma limit: data grows 3.00 | data fixed 2.00
+R=1        affordable tries    109.0   gamma limit: data grows 2.04 | data fixed 1.28
+R=10       affordable tries     19.9   gamma limit: data grows 1.30 | data fixed 1.04
+R=1000000  affordable tries     10.0   gamma limit: data grows 1.00 | data fixed 1.00
+gamma=0.8: needs 6.3 tries, always affords more than 10, so it wins at every R
+gamma=1.5: the small model wins while R < 4.58
+gamma=2.0: the small model wins while R < 1.10
+
+== part 7
+R=1   small model, 109.0 tries: 0.571 | big model, 1 try: 0.514
+R=10  small model, 19.9 tries: 0.379 | big model, 1 try: 0.514
+crossover: R = 4.58 with no unsolvable problems, R = 1.95 with 20% unsolvable at N=1
+R=1   best use of the same budget: size 5.8, 13.2 tries, accuracy 0.702
+R=10  best use of the same budget: size 7.1, 2.1 tries, accuracy 0.540

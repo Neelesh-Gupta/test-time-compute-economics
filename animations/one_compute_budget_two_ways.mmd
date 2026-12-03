@@ -1,0 +1,15 @@
+flowchart LR
+    A["One fixed<br/>FLOP budget"]
+    A ==>|"spend on training"| B["Train a big model<br/>M times larger"]
+    A ==>|"spend on tries"| D["Train a<br/>small model"]
+    B --> C["One try<br/>per question"]
+    D --> E["k tries<br/>per question"]
+    E --> F["Pick one<br/>answer"]
+    C --> G{"Which is right<br/>more often?"}
+    F --> G
+    classDef start fill:#f1f3f5,stroke:#495057,color:#1a1a1a
+    classDef big fill:#ffe8cc,stroke:#d9480f,color:#1a1a1a
+    classDef small fill:#d0ebff,stroke:#1971c2,color:#1a1a1a
+    class A,G start
+    class B,C big
+    class D,E,F small
